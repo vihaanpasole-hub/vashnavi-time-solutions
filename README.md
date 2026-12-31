@@ -23,3 +23,7 @@ Reference documentation
 - https://vercel.com/docs/functions/runtimes/node-js
 - https://vercel.com/docs/project-configuration
 - https://supabase.com/docs/guides/database/postgres/row-level-security
+
+## Software downloads
+Open Software in the admin panel to add, edit or delete download entries. Supply a public HTTPS link to the software file or its download page, plus optional version, platform and description. The software installers remain at that URL. Only their metadata and links are stored in Supabase. The public page is /downloads.html.
+migration-software.sql has already been applied to the current Supabase project.
