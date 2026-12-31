@@ -27,3 +27,10 @@ Reference documentation
 ## Software downloads
 Open Software in the admin panel to add, edit or delete download entries. Supply a public HTTPS link to the software file or its download page, plus optional version, platform and description. The software installers remain at that URL. Only their metadata and links are stored in Supabase. The public page is /downloads.html.
 migration-software.sql has already been applied to the current Supabase project.
+
+## Live website
+Public website https://vaishnavi-time-solutions.vercel.app/
+Downloads https://vaishnavi-time-solutions.vercel.app/downloads.html
+Admin https://vaishnavi-time-solutions.vercel.app/admin.html
+
+The Vercel project is connected to vihaanpasole-hub/vashnavi-time-solutions, production branch main. The software installers are not uploaded to GitHub. Download entries use the links entered by an administrator.
